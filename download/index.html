@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>دانلود اپ کافه جاوید</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;700&display=swap" rel="stylesheet" />
+    <style>
+      :root {
+        --green: #1b4332;
+        --green-2: #245c46;
+        --tint: #e8f0eb;
+        --ink: #17251e;
+        --muted: #5b6b62;
+        --accent: #f2b55a;
+      }
+      * { box-sizing: border-box; }
+      html {
+        -webkit-text-size-adjust: 100%;
+      }
+      body {
+        margin: 0;
+        min-height: 100vh;
+        min-height: 100dvh;
+        font-family: Vazirmatn, Tahoma, sans-serif;
+        color: var(--ink);
+        background:
+          radial-gradient(720px 360px at 100% -8%, rgba(242, 181, 90, 0.26), transparent 55%),
+          linear-gradient(180deg, #f4f7f5 0%, #e7efe9 100%);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: max(16px, env(safe-area-inset-top)) max(16px, env(safe-area-inset-right)) max(16px, env(safe-area-inset-bottom)) max(16px, env(safe-area-inset-left));
+        overflow-x: hidden;
+      }
+      .card {
+        width: min(420px, 100%);
+        background: rgba(255, 255, 255, 0.94);
+        border: 1px solid rgba(27, 67, 50, 0.12);
+        border-radius: 24px;
+        box-shadow: 0 18px 44px rgba(23, 37, 30, 0.12);
+        padding: 22px 18px 20px;
+        text-align: center;
+      }
+      .brand {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+        margin-bottom: 14px;
+      }
+      .logo {
+        display: block;
+        width: 72px;
+        height: 72px;
+        border-radius: 20px;
+        object-fit: cover;
+        box-shadow: 0 8px 20px rgba(27, 67, 50, 0.16);
+        background: var(--tint);
+      }
+      .badge {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        padding: 5px 12px;
+        border-radius: 999px;
+        background: color-mix(in srgb, var(--accent) 35%, white);
+        color: #7a4a0d;
+        font-size: 0.75rem;
+        font-weight: 700;
+        line-height: 1.4;
+        white-space: nowrap;
+      }
+      h1 {
+        margin: 0 0 6px;
+        font-size: 1.4rem;
+        line-height: 1.35;
+        color: var(--green);
+      }
+      .lead {
+        margin: 0 0 18px;
+        color: var(--muted);
+        line-height: 1.75;
+        font-size: 0.92rem;
+      }
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 100%;
+        min-height: 52px;
+        padding: 12px 16px;
+        border-radius: 16px;
+        background: linear-gradient(180deg, var(--green-2), var(--green));
+        color: #fff;
+        font-weight: 700;
+        text-decoration: none;
+        font-size: 1.02rem;
+        box-shadow: 0 10px 24px rgba(27, 67, 50, 0.26);
+        -webkit-tap-highlight-color: transparent;
+      }
+      .btn:active { transform: translateY(1px); }
+      .btns {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+      }
+      .btn-bazaar {
+        background: #fff;
+        color: var(--green);
+        border: 2px solid var(--green);
+        box-shadow: none;
+      }
+      .hint {
+        margin: 12px 0 0;
+        font-size: 0.8rem;
+        line-height: 1.7;
+        color: var(--muted);
+      }
+      .divider {
+        display: none;
+        height: 1px;
+        margin: 20px 0 16px;
+        background: rgba(27, 67, 50, 0.1);
+        border: 0;
+      }
+      .qr-block {
+        display: none;
+      }
+      .qr-wrap {
+        margin: 0 auto 8px;
+        width: fit-content;
+        max-width: 100%;
+        padding: 12px;
+        border-radius: 18px;
+        background: #fff;
+        border: 1px solid rgba(27, 67, 50, 0.1);
+      }
+      .qr-wrap img {
+        display: block;
+        width: min(200px, 56vw);
+        height: auto;
+        aspect-ratio: 1;
+      }
+      @media (min-width: 640px) {
+        body { padding: 28px 20px; }
+        .card {
+          border-radius: 28px;
+          padding: 28px 24px 24px;
+        }
+        .logo { width: 80px; height: 80px; }
+        h1 { font-size: 1.55rem; }
+        .divider { display: block; }
+        .qr-block { display: block; }
+        .qr-wrap img { width: 200px; }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="card">
+      <div class="brand">
+        <img class="logo" src="/cafe-logo.png" alt="کافه جاوید" onerror="this.style.display='none'" />
+        <span class="badge">اپلیکیشن اندروید</span>
+      </div>
+      <h1>کافه جاوید</h1>
+      <p class="lead">برای سفارش آنلاین، اپ را روی گوشی خود نصب کنید.</p>
+      <div class="btns">
+        <a class="btn" href="./CafeJavid.apk" download="CafeJavid.apk">دانلود مستقیم از وب‌سایت</a>
+        <a class="btn btn-bazaar" href="https://cafebazaar.ir/app/com.cafejavid" target="_blank" rel="noopener">دانلود از کافه بازار</a>
+      </div>
+      <p class="hint">اگر پیام هشدار نصب آمد، گزینه نصب را بزنید. فایل از سایت رسمی کافه جاوید است.</p>
+      <hr class="divider" />
+      <div class="qr-block">
+        <div class="qr-wrap">
+          <img src="./qr-download.png" alt="QR دانلود اپ کافه جاوید" />
+        </div>
+        <p class="hint">با دوربین گوشی این کد را اسکن کنید</p>
+      </div>
+    </main>
+  </body>
+</html>
